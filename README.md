@@ -22,7 +22,7 @@
 
 **PATRIOT (Part 4)** transitions the **RP2040** arcade platform from vector polygons (`128×32`) to **multi-sprite raster `.bmp` animation on a `128×64` monochrome OLED display** paired with **full stereo I2S audio playback**. Built on the **Waveshare RP2040-One (4 MB)** board, the extra Flash capacity stores multiple `.bmp` sprite sheets and `.wav` sound effects directly on the `CIRCUITPY` filesystem.
 
-### 🎬 Animated Gameplay Storyboard (`main.py`)
+### 🎬 Animated Gameplay Storyboard (`main.py rename the filename of the first game city_tank5.py`)
 1. **Village Defense Setup:** Displays a central village house (`city1.bmp`), a defensive artillery cannon on the left (`gun1.bmp`), and an approaching enemy tank on the right (`tank1.bmp`).
 2. **Artillery Strike:** The cannon fires (`mixkit-8-bit-bomb-explosion-2811.wav`), launching a `2×2` projectile (`dot_sprite`) along a multi-segment ballistic arc over the village to hit the tank.
 3. **Tank Destruction & Retreat:** `tank1.bmp` is swapped for the damaged `tank3.bmp` sprite and pulled back off-screen.
