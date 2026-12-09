@@ -1,6 +1,6 @@
 # 🎖️🔊 PATRIOT (Part 4) — RP2040-One Bitmap Sprite Arcade & Stereo I2S Audio Console (`OLED 128×64` + `UDA1334A` + `PAM8403`)
 
-**Author:** Oleksii Volodymyrovych Kravchenko (**AVKROBOTICS**)  
+**Author:**  (**AVKROBOTICS**)  
 **Location:** Kyiv, Ukraine  
 **Platform:** Waveshare **RP2040-One** (USB-A Flash-Drive Form Factor, Dual-Core Arm Cortex-M0+ @ 133 MHz, 264 KB SRAM, 4 MB Flash) + **OLED 128×64** (SSD1306 I2C) + **UDA1334A** Stereo I2S DAC + **PAM8403** 2×3 W Stereo Class-D Amplifier
 
