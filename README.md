@@ -14,7 +14,7 @@
 
 | Scene 1: Village Defense & Artillery Shot | Scene 2: Tank Hit & Retreat | Scene 3: Helicopter Paratrooper & Guard Dog |
 | :---: | :---: | :---: |
-| ![Gameplay Screen 1](docs/console_demo2.png) | ![Gameplay Screen 2](docs/console_demo3.png) | ![Gameplay Screen 3](docs/console_demo4.png) |
+| ![Gameplay Screen 1](docs/console_demo2.png) | ![Gameplay Screen 2](docs/console_demo3.png) | ![Gameplay Screen 3](docs/console_demo4.png) | (docs/OLED128X64_RP2040.png) |
 
 ---
 
