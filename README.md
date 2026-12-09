@@ -13,7 +13,7 @@
 | ![Assembled Hardware Prototype](docs/console_demo1.png) | ![UDA1334A and PAM8403 Stereo Schematic](docs/uda1334_pam8403_schematic.png) |
 
 | Scene 1: Village Defense & Artillery Shot | Scene 2: Tank Hit & Retreat | Scene 3: Helicopter Paratrooper & Guard Dog |
-| :---: | :---: | :---: |
+| :---: | :---: | :---: |:---: |
 | ![Gameplay Screen 1](docs/console_demo2.png) | ![Gameplay Screen 2](docs/console_demo3.png) | ![Gameplay Screen 3](docs/console_demo4.png) | ![Gameplay Screen 4](docs/OLED128X64_RP2040.png) |
 
 ---
